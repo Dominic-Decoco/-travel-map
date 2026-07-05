@@ -1,0 +1,9 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #2e2417 radial-gradient(ellipse at 50% 30%, #4a3a24 0%, #2e2417 70%);
+  min-height: 100vh;
+}
